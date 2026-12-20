@@ -1,6 +1,6 @@
 * {box-sizing:border-box}
 :root {--ink:#142f34;--teal:#146862;--rust:#b2361d;--rule:#cbd3cb;--paper:#fcfaf4}
-body {margin:0 auto;padding:0 5%;max-width:1220px;background:var(--paper);color:var(--ink);font:17px/1.55 "Segoe UI",Arial,sans-serif}
+body {margin:0 auto;padding:0 min(3.5vw,50px);max-width:1440px;background:var(--paper);color:var(--ink);font:17px/1.55 "Segoe UI",Arial,sans-serif}
 a {color:var(--teal);font-weight:600;text-underline-offset:4px;text-decoration-thickness:1px}
 a:hover, a:focus-visible {color:var(--rust);text-decoration:underline}
 :focus-visible {outline:3px solid var(--rust);outline-offset:4px}
@@ -16,7 +16,7 @@ nav a {font-weight:500}
 nav [aria-current] {color:var(--rust);text-decoration:underline;text-underline-offset:7px}
 .cv {border-radius:30px;background:var(--ink);color:white;padding:7px 17px;font-size:15px}
 .cv:hover,.cv:focus-visible {background:var(--rust);color:white}
-main {max-width:900px;margin:50px auto 70px}
+main {max-width:1080px;margin:50px auto 70px}
 main:has(.intro) {max-width:none;margin-top:0}
 h1,h2,h3 {font-family:Georgia,serif;font-weight:normal;line-height:1.12;letter-spacing:-.035em;margin:0}
 h1 {font-size:clamp(40px,5vw,64px)}
@@ -53,6 +53,7 @@ article p,.authors {font-size:16px;margin:5px 0 0}
 .plot {flex:none}
 footer {border-top:1px solid var(--rule);padding:23px 0;font-size:14px}
 @media(max-width:960px) {
+  body {padding:0 5%}
   header {flex-wrap:wrap;gap:14px}
   nav {order:3;width:100%;justify-content:space-between;gap:12px;flex-wrap:wrap}
   .intro {grid-template-columns:1.6fr 1fr}
