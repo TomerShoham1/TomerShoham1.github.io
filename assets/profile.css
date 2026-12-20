@@ -1,0 +1,68 @@
+* {box-sizing:border-box}
+:root {--ink:#142f34;--teal:#146862;--rust:#b2361d;--rule:#cbd3cb;--paper:#fcfaf4}
+body {margin:0 auto;padding:0 5%;max-width:1220px;background:var(--paper);color:var(--ink);font:17px/1.55 "Segoe UI",Arial,sans-serif}
+a {color:var(--teal);font-weight:600;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover, a:focus-visible {color:var(--rust);text-decoration:underline}
+:focus-visible {outline:3px solid var(--rust);outline-offset:4px}
+.skip {position:absolute;top:-100px}
+.skip:focus {top:0;background:white}
+header, nav, .brand, .links, footer, .section-head {display:flex;align-items:center;gap:1.5rem}
+header, footer, .section-head {justify-content:space-between}
+header {padding:21px 0;border-bottom:1px solid var(--rule)}
+header a, footer a, h3 a, h2 a {color:inherit;text-decoration:none}
+.brand {gap:10px;font:bold 22px Georgia,serif;white-space:nowrap}
+nav {font-size:15px;margin-left:auto}
+nav a {font-weight:500}
+nav [aria-current] {color:var(--rust);text-decoration:underline;text-underline-offset:7px}
+.cv {border-radius:30px;background:var(--ink);color:white;padding:7px 17px;font-size:15px}
+.cv:hover,.cv:focus-visible {background:var(--rust);color:white}
+main {max-width:900px;margin:50px auto 70px}
+main:has(.intro) {max-width:none;margin-top:0}
+h1,h2,h3 {font-family:Georgia,serif;font-weight:normal;line-height:1.12;letter-spacing:-.035em;margin:0}
+h1 {font-size:clamp(40px,5vw,64px)}
+h2 {font-size:clamp(29px,3vw,36px)}
+h3 {font-size:clamp(21px,2vw,25px);letter-spacing:-.02em;line-height:1.22}
+h2 a,h3 a {font-weight:inherit}
+h1 span {color:#e74822}
+p {margin:.65em 0;color:#354e50;max-width:75ch}
+.intro {display:grid;grid-template-columns:1.45fr 1fr;align-items:center;gap:4%;padding:44px 0 38px}
+.intro h1 {font-size:clamp(52px,6.5vw,84px);letter-spacing:-.06em}
+.label {color:var(--rust);font:bold 12px/1.45 Consolas,monospace;letter-spacing:.075em;text-transform:uppercase;margin-bottom:7px}
+.lead {font:clamp(21px,2vw,25px)/1.32 Georgia,serif;color:var(--ink);margin:.45em 0}
+.links {font-size:15px;margin-top:20px}
+figure {margin:0;text-align:center;background:url(/images/noise.svg) no-repeat center top/100% auto;aspect-ratio:420/296;position:relative}
+figure img {position:absolute;left:28%;top:10%;width:44%;height:auto;aspect-ratio:1;object-fit:cover;border:5px solid var(--paper);border-radius:50%}
+figcaption {position:absolute;top:89%;width:100%;font:italic 15px Georgia,serif;color:var(--teal)}
+section:not(.intro) {border-top:1px solid var(--rule);padding:26px 0}
+main>h1 + section, main>p + section {margin-top:32px}
+.section-head {margin-bottom:6px}
+.section-head a,.extra {font-size:14px;white-space:nowrap}
+article {padding:20px 0;display:flex;align-items:center;gap:28px}
+article+article {border-top:1px solid var(--rule)}
+article p,.authors {font-size:16px;margin:5px 0 0}
+.authors {font-size:14px;color:var(--teal)}
+.extra {display:inline-block;margin:5px 12px 0 0}
+.plot {flex:none}
+footer {border-top:1px solid var(--rule);padding:23px 0;font-size:14px}
+@media(max-width:960px) {
+  header {flex-wrap:wrap;gap:14px}
+  nav {order:3;width:100%;justify-content:space-between;gap:12px;flex-wrap:wrap}
+  .intro {grid-template-columns:1.3fr 1fr}
+  figcaption {top:95%}
+}
+@media(max-width:700px) {
+  body {font-size:16px}
+  .intro {display:flex;flex-direction:column;padding:24px 0}
+  figure {order:-1;width:min(78%,285px);margin-bottom:32px}
+  figcaption {font-size:14px;top:91%;left:-13%;width:126%}
+  .intro h1 {font-size:clamp(35px,12vw,56px)}
+  .label {font-size:11px}
+  header {padding:13px 0}
+  nav {justify-content:center;gap:9px 17px;font-size:14px}
+  .links {gap:12px;font-size:14px;flex-wrap:wrap}
+  .section-head {align-items:start;flex-direction:column;gap:6px}
+  article {gap:12px;align-items:start}
+  .plot {width:52px;height:auto;margin-top:20px}
+  footer {flex-wrap:wrap;gap:6px}
+  main {margin:30px auto}
+}

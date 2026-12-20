@@ -1,4 +1,7 @@
 ---
+layout: profile
+role: 2023–present · Co-developer and instructor
+summary: I designed and teach a hands-on course in differential privacy. An online version is in development.
 title: "67518 - Applied Data Privacy"
 collection: teaching
 type: "Graduate course"

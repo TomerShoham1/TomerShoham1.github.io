@@ -1,0 +1,31 @@
+---
+permalink: /
+layout: profile
+title: Tomer Shoham
+---
+<section class="intro">
+  <div>
+    <div class="label">Computer Science · Hebrew University of Jerusalem</div>
+    <h1>Tomer Shoham<span>.</span></h1>
+    <p class="lead">I’m a PhD candidate studying how to draw reliable conclusions from data while protecting individual privacy.</p>
+    <p>I work on differential privacy, confidence intervals and resampling with Katrina Ligett and Yosef Rinott. I also study quantum computing experiments with Gil Kalai.</p>
+    <div class="links">
+      <a href="mailto:{{ site.author.email }}">Email ↗</a>
+      <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
+      <a href="https://www.linkedin.com/in/{{ site.author.linkedin }}/">LinkedIn ↗</a>
+    </div>
+  </div>
+  <figure>
+    <img src="/images/profile.png" alt="Tomer Shoham" width="178" height="178">
+    <figcaption>Adding noise to things is my guilty pleasure.</figcaption>
+  </figure>
+</section>
+<section>
+  <div class="section-head"><h2>Selected publications</h2><a href="/publications/">All publications →</a></div>
+  {% assign papers = site.publications | where_exp: "post", "post.featured != nil" | sort: "featured" %}
+  {% for paper in papers %}{% include paper.html %}{% endfor %}
+</section>
+<section>
+  <h2>Education</h2>
+  <p>Hebrew University of Jerusalem · PhD in Computer Science (in progress), MSc in Statistics and BSc in Economics &amp; Statistics. Both earlier degrees were awarded magna cum laude.</p>
+</section>

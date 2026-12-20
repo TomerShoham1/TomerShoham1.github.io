@@ -1,4 +1,7 @@
 ---
+layout: profile
+role: 2021–present · Co-developer and teaching assistant
+summary: I develop course materials, write exercises and teach tutorials.
 title: "67508 - Foundations of Data Privacy"
 collection: teaching
 type: "Undergraduate and graduate course"

@@ -1,4 +1,6 @@
 ---
+layout: profile
+role: 2023–2024 · Teaching assistant
 title: "47711 - Networks, Crowds, and Markets"
 collection: teaching
 type: "Teaching Assistant"

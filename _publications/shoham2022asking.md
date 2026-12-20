@@ -1,4 +1,5 @@
 ---
+summary: "We adapt the queries used in statistical tests to limit the impact of privacy noise."
 title: "Asking the proper question: Adjusting queries to statistical procedures under differential privacy"
 authors: "Shoham, Tomer and Rinott, Yosef"
 venue: "International Conference on Privacy in Statistical Databases"

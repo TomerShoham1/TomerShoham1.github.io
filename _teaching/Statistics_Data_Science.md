@@ -1,4 +1,6 @@
 ---
+layout: profile
+role: 2022–2023 · Teaching assistant
 title: "52015 - Statistics for Data Science"
 collection: teaching
 type: "Teaching Assistant"

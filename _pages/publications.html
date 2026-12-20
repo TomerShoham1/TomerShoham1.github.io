@@ -1,35 +1,14 @@
 ---
-layout: archive
-title: "Publications"
+layout: profile
+title: Publications
 permalink: /publications/
-author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap" style="margin-bottom: 2rem;">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
-
-{% include base_path %}
-
-{% assign publications_by_year = site.publications | sort: 'date' | reverse %}
-
-<h2 class="publication-section-title">Journal Papers</h2>
-{% for post in publications_by_year %}
-  {% if post.keywords contains "journal" %}
-    {% include archive-single.html %}
-  {% endif %}
-{% endfor %}
-
-<h2 class="publication-section-title">Conference Papers</h2>
-{% for post in publications_by_year %}
-  {% if post.keywords contains "conference" %}
-    {% include archive-single.html %}
-  {% endif %}
-{% endfor %}
-
-<h2 class="publication-section-title">Preprint Papers</h2>
-{% for post in publications_by_year %}
-  {% if post.keywords contains "preprint" %}
-    {% include archive-single.html %}
-  {% endif %}
+<p>Find citations on <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a></p>
+{% assign papers = site.publications | sort: 'year' | reverse %}
+{% assign groups = "conference,journal,preprint" | split: "," %}
+{% for group in groups %}
+<section>
+<h2>{% case group %}{% when 'conference' %}Conference papers{% when 'journal' %}Journal articles{% else %}Preprints{% endcase %}</h2>
+{% for paper in papers %}{% if paper.keywords contains group %}{% include paper.html %}{% endif %}{% endfor %}
+</section>
 {% endfor %}

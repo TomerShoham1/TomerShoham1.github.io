@@ -1,14 +1,14 @@
 ---
-layout: archive
-title: "Teaching"
+layout: profile
+title: Teaching
 permalink: /teaching/
-author_profile: true
 ---
-
-{% include base_path %}
-
-{% assign teaching_items = site.teaching | sort: "teaching_order" %}
-{% for post in teaching_items %}
-  {% include archive-single.html %}
+<p>Courses at the Hebrew University of Jerusalem</p>
+{% assign courses = site.teaching | sort: "teaching_order" %}
+{% for course in courses %}
+<section>
+<div class="label">{{ course.role }}</div>
+<h2>{% if course.summary %}<a href="{{ course.url }}">{{ course.title }} →</a>{% else %}{{ course.title }}{% endif %}</h2>
+{% if course.summary %}<p>{{ course.summary }}</p>{% endif %}
+</section>
 {% endfor %}
-

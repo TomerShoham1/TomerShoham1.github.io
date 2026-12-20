@@ -1,0 +1,15 @@
+<article>
+  {% if page.url == '/' %}
+  <img class="plot" src="/images/{{ paper.plot }}.svg" alt="" width="96" height="66">
+  {% endif %}
+  <div>
+    <div class="label">{{ paper.year }} · {% if paper.keywords contains 'conference' %}PSD{% elsif paper.keywords contains 'preprint' %}Preprint{% else %}{{ paper.venue }}{% endif %}</div>
+    <h3><a href="{{ paper.paperurl }}">{{ paper.title | escape }} ↗</a></h3>
+    {% unless page.url == '/' %}
+    <div class="authors">{% assign authors = paper.authors | split: " and " %}{% for author in authors %}{{ author | split: ", " | reverse | join: " " }}{% unless forloop.last %}, {% endunless %}{% endfor %}</div>
+    {% endunless %}
+    <p>{{ paper.summary }}</p>
+    {% if paper.preprint %}<a class="extra" href="{{ paper.preprint }}">arXiv version ↗</a>{% endif %}
+    {% if paper.codeurl and paper.codeurl != "" %}<a class="extra" href="{{ paper.codeurl }}">Code ↗</a>{% endif %}
+  </div>
+</article>
