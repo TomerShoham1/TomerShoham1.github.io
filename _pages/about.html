@@ -7,8 +7,10 @@ title: Tomer Shoham
   <div>
     <div class="label">Computer Science · Hebrew University of Jerusalem</div>
     <h1>Tomer Shoham<span>.</span></h1>
-    <p class="lead">I’m a PhD candidate studying how to draw reliable conclusions from data while protecting individual privacy.</p>
-    <p>I work on differential privacy, confidence intervals and resampling with Katrina Ligett and Yosef Rinott. I also study quantum computing experiments with Gil Kalai.</p>
+    <p class="lead">I’m a fifth-year PhD candidate in computer science. As I get ready to graduate, I’m looking for my next research role in academia or industry.</p>
+    <p>I work at the intersection of statistics and differential privacy, advised by Katrina Ligett and Yosef Rinott. One question I study is how much uncertainty privacy adds when we compare the risk of a disease in two groups.</p>
+    <p>I develop confidence intervals for relative risk, odds ratios and other statistics that account for both sampling variability and privacy noise. I’m currently studying how subsampling and the bootstrap affect privacy and statistical accuracy.</p>
+    <p>I also work with Gil Kalai on the statistics of quantum computing experiments, including <a href="https://doi.org/10.1214/21-STS824">Google’s 2019 quantum supremacy claim</a>.</p>
     <div class="links">
       <a href="mailto:{{ site.author.email }}">Email ↗</a>
       <a href="{{ site.author.googlescholar | escape }}">Google Scholar ↗</a>
@@ -17,15 +19,20 @@ title: Tomer Shoham
   </div>
   <figure>
     <img src="/images/profile.png" alt="Tomer Shoham" width="178" height="178">
+    <img class="density" src="/images/noise.svg" alt="Normal distribution with the central 95% shaded" width="420" height="165">
     <figcaption>Adding noise to things is my guilty pleasure.</figcaption>
   </figure>
+</section>
+<section class="education">
+  <div class="section-head"><h2>Education</h2><span>Hebrew University of Jerusalem</span></div>
+  <ul>
+    <li><div class="label">2022–present</div><h3>PhD in Computer Science</h3><em>In progress</em></li>
+    <li><div class="label">2018–2021</div><h3>MSc in Statistics</h3><em>Magna cum laude</em></li>
+    <li><div class="label">2015–2018</div><h3>BSc in Economics &amp; Statistics</h3><em>Magna cum laude</em></li>
+  </ul>
 </section>
 <section>
   <div class="section-head"><h2>Selected publications</h2><a href="/publications/">All publications →</a></div>
   {% assign papers = site.publications | where_exp: "post", "post.featured != nil" | sort: "featured" %}
   {% for paper in papers %}{% include paper.html %}{% endfor %}
-</section>
-<section>
-  <h2>Education</h2>
-  <p>Hebrew University of Jerusalem · PhD in Computer Science (in progress), MSc in Statistics and BSc in Economics &amp; Statistics. Both earlier degrees were awarded magna cum laude.</p>
 </section>
