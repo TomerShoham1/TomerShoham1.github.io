@@ -27,12 +27,14 @@ h1 span {color:#e74822}
 p {margin:.65em 0;color:#354e50;max-width:75ch}
 .intro {display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:4%;padding:32px 0}
 .intro h1 {font-size:clamp(52px,6vw,74px);letter-spacing:-.06em}
+.intro h2 {font-size:23px;margin-top:18px}
+.intro h2 + p {margin-top:5px}
 .label {color:var(--rust);font:bold 12px/1.45 Consolas,monospace;letter-spacing:.075em;text-transform:uppercase;margin-bottom:7px}
 .lead {font:clamp(21px,2vw,25px)/1.32 Georgia,serif;color:var(--ink);margin:.45em 0}
 .links {font-size:15px;margin-top:20px}
 figure {margin:0;text-align:center}
 figure img {display:block;margin:auto;height:auto}
-figure img:first-child {width:min(54%,184px);aspect-ratio:1;object-fit:cover;border-radius:50%;outline:1px solid var(--teal);outline-offset:6px}
+figure img:first-child {width:min(62%,232px);aspect-ratio:1;object-fit:cover;border-radius:50%;outline:1px solid var(--teal);outline-offset:6px}
 .density {width:100%;margin:18px auto 8px}
 figcaption {font:italic 16px Georgia,serif;color:var(--teal)}
 .education span {color:#354e50;font-size:16px}
