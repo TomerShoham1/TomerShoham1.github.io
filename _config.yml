@@ -22,7 +22,7 @@ repository               : "TomerShoham1/TomerShoham1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "tomer-shoham-whiteboard.webp"
   name             : "Tomer Shoham"
   pronouns         : # example: "she/her"  
   bio              : "PhD candidate in computer science at the Hebrew University, working on differential privacy and statistics"
